@@ -1,4 +1,3 @@
-- am folosit ca schelet de lucru laboratorul 9
 - pentru parsarea datelor JSON am folosit parson (cel de pe git-ul dat in enuntul temei) - parson.c/parson.h :
     - json_value_init_object - creaza obiectul JSON
     - json_value_get_object - obtine un pointer catre structura obiectului JSON
